@@ -1,0 +1,37 @@
+{
+  "n_days": 3529,
+  "mean_realized": 11.28,
+  "mean_vix": 17.75,
+  "mean_har": 11.41,
+  "unconditional_VRP_vix_minus_rv": 6.48,
+  "encompassing": {
+    "b_vix": 0.394,
+    "c_har": 0.341,
+    "c_har_t": 2.28,
+    "c_har_p": 0.0224,
+    "R2": 0.384,
+    "R2_vix_only": 0.375
+  },
+  "vrp_timing": {
+    "alpha": -1.679,
+    "beta": 0.757,
+    "beta_t": 6.26,
+    "beta_p": 0.0,
+    "R2": 0.263
+  },
+  "ic_signal_vs_realized_dev": 0.5758,
+  "qlike_har": 0.2849,
+  "qlike_vix": 0.461,
+  "vrp_timing_nonoverlap": {
+    "n": 169,
+    "beta": 0.792,
+    "beta_t": 7.69,
+    "beta_p": 0.0
+  },
+  "naive_control": {
+    "c_naive_t": -0.07,
+    "qlike_naive": 0.3952,
+    "note": "if naive also beats VIX, edge is generic RV-info not HAR-specific"
+  },
+  "verdict": "BEATS IV \u2014 forecast carries info beyond implied (real vol edge; scope instrument)"
+}

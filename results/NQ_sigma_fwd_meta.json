@@ -1,0 +1,22 @@
+{
+  "instrument": "NQ",
+  "model": "har_log",
+  "rv_measure": "tsrv_1s",
+  "horizons": [
+    1,
+    5,
+    15,
+    30,
+    60
+  ],
+  "warmup_days": 30,
+  "train_days": 30,
+  "n_harmonics": 6,
+  "warm_cut": "2025-10-01 00:00:00+00:00",
+  "seasonal": {
+    "peak": 6.258,
+    "trough": 0.2748,
+    "peak_trough_ratio": 22.7693,
+    "cv": 0.8524
+  }
+}

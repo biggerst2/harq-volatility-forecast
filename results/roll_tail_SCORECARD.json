@@ -1,0 +1,155 @@
+{
+  "G1_net_positive": {
+    "LINEAR": {
+      "value": 30693.15,
+      "pass": true
+    },
+    "CONVEX": {
+      "value": -51556.0,
+      "pass": false
+    }
+  },
+  "G2_tail_ratio_ge_3": {
+    "LINEAR": {
+      "median": 1.0,
+      "worst_offset": -3.79,
+      "pass": false
+    },
+    "CONVEX": {
+      "median": -1.05,
+      "worst_offset": -6.23,
+      "pass": false
+    }
+  },
+  "G3_timing_shrinks_tail_vs_always": {
+    "LINEAR": {
+      "worst_trade": -24815.5,
+      "always": -25897.61,
+      "cvar5": -15036.6,
+      "always_cvar5": -9241.13,
+      "pass": false
+    },
+    "CONVEX": {
+      "worst_trade": -31327.85,
+      "always": -44644.82,
+      "cvar5": -13460.35,
+      "always_cvar5": -12834.17,
+      "pass": false
+    },
+    "caveat": "passes only because mean position is 0.018 (near-flat), not because spikes are dodged"
+  },
+  "G4_beats_always_IR": {
+    "LINEAR": {
+      "timed": 0.1,
+      "always": 3.82,
+      "pass": false
+    },
+    "CONVEX": {
+      "timed": -0.18,
+      "always": 2.55,
+      "pass": false
+    }
+  },
+  "G5_shuffle": {
+    "actual_total_net": -26093.0,
+    "shuffle_mean": -35275.0,
+    "shuffle_p50": -36682.0,
+    "shuffle_p95": 56877.0,
+    "pctile_of_actual": 55.6,
+    "pass": false
+  },
+  "G6_crowding": {
+    "LINEAR": {
+      "vix_threshold": 12.01,
+      "n_trades": 15,
+      "pnl_from_calm_decile": 29983.0,
+      "share_of_total": 0.977
+    },
+    "CONVEX": {
+      "vix_threshold": 12.01,
+      "n_trades": 15,
+      "pnl_from_calm_decile": 17134.0,
+      "share_of_total": -0.657
+    }
+  },
+  "G7_VX_relevance": {
+    "beta": -0.0793,
+    "t": -0.38,
+    "p": 0.7064,
+    "R2": 0.0005,
+    "note": "b>0 & significant => signal has power over the quantity a short VX future pays"
+  },
+  "gate_summary": {
+    "G1_net_positive": "FAIL",
+    "G2_tail_ratio_ge_3": "FAIL",
+    "G3_timing_shrinks_tail_vs_always": "FAIL",
+    "G4_beats_always_IR": "FAIL",
+    "G5_shuffle": "FAIL"
+  },
+  "VERDICT": "KILL",
+  "intratrade_MTM_linear_vega": {
+    "PREREG": {
+      "worst_intratrade_mtm_usd": -22140.0,
+      "worst_intratrade_entry": "2020-02-03",
+      "settle_only_worst_trade_usd": -24816.0,
+      "n_trades_with_mtm_worse_than_-20k": 1
+    },
+    "ALWAYS_SHORT": {
+      "worst_intratrade_mtm_usd": -50700.0,
+      "worst_intratrade_entry": "2020-03-04",
+      "settle_only_worst_trade_usd": -25898.0,
+      "n_trades_with_mtm_worse_than_-20k": 6
+    }
+  },
+  "intratrade_note": "Settle-only accounting understates the tail: a real position is marked and margined daily. ALWAYS_SHORT is a benchmark/hurdle here, NOT a recommended strategy.",
+  "posthoc_beats_always": {
+    "PREREG_clip(-z,-1,1)": {
+      "LINEAR": false,
+      "CONVEX": false
+    },
+    "POSTHOC_gated_short_clip(-z,0,1)": {
+      "LINEAR": false,
+      "CONVEX": false
+    },
+    "POSTHOC_binary_short_if_fres<0": {
+      "LINEAR": false,
+      "CONVEX": false
+    },
+    "POSTHOC_binary_short_if_z<-0.5": {
+      "LINEAR": false,
+      "CONVEX": false
+    }
+  },
+  "vrp_by_signal_quintile": {
+    "Q1": {
+      "mean_vrp_volpts": 8.64,
+      "std": 8.09,
+      "worst_vrp_volpts": -44.04,
+      "n_days": 605
+    },
+    "Q2": {
+      "mean_vrp_volpts": 5.24,
+      "std": 5.51,
+      "worst_vrp_volpts": -43.09,
+      "n_days": 605
+    },
+    "Q3": {
+      "mean_vrp_volpts": 5.97,
+      "std": 4.31,
+      "worst_vrp_volpts": -25.77,
+      "n_days": 605
+    },
+    "Q4": {
+      "mean_vrp_volpts": 6.21,
+      "std": 5.03,
+      "worst_vrp_volpts": -31.1,
+      "n_days": 605
+    },
+    "Q5": {
+      "mean_vrp_volpts": 7.08,
+      "std": 5.55,
+      "worst_vrp_volpts": -18.41,
+      "n_days": 605
+    }
+  }
+}

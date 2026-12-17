@@ -1,0 +1,39 @@
+{
+  "0DTE ~1d vs VIX1D": {
+    "label": "0DTE ~1d vs VIX1D",
+    "n_days": 1013,
+    "span": "2022-05-13..2026-05-28",
+    "mean_realized": 11.12,
+    "mean_implied": 16.28,
+    "uncond_VRP": 5.16,
+    "c_har_t": 1.14,
+    "c_har_p": 0.2562,
+    "R2": 0.684,
+    "R2_implied_only": 0.68,
+    "timing_beta": 0.471,
+    "timing_t": 4.18,
+    "timing_nonoverlap_t": 4.18,
+    "timing_nonoverlap_n": 1013,
+    "ic_dev": 0.5051,
+    "incremental": false
+  },
+  "~9d vs VIX9D": {
+    "label": "~9d vs VIX9D",
+    "n_days": 3513,
+    "span": "2012-05-18..2026-05-18",
+    "mean_realized": 11.09,
+    "mean_implied": 17.05,
+    "uncond_VRP": 5.97,
+    "c_har_t": 1.93,
+    "c_har_p": 0.0533,
+    "R2": 0.585,
+    "R2_implied_only": 0.581,
+    "timing_beta": 0.652,
+    "timing_t": 5.65,
+    "timing_nonoverlap_t": 9.06,
+    "timing_nonoverlap_n": 391,
+    "ic_dev": 0.598,
+    "incremental": false
+  },
+  "phase1_verdict": "FAIL \u2014 short-dated implied already spans the forecast; STOP per pre-reg (pivot)"
+}
